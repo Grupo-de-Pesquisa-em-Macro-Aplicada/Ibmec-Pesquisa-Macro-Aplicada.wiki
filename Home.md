@@ -4,7 +4,7 @@ A teoria macroeconômica há muito lida com as diferenças idiossincráticas
 # Agenda
 ## 1.1 [04/03/2020] Modelos microfundamentados
 Uma breve contextualização sobre a agenda de pesquisa na macroeconomia após a crítica de Lucas Jr (1976), seguindo MANKIW (1990), e análise de ciclos econômicos com modelos microfundamentados seguindo o capítulo 1 de Barbosa (2017). 
-## 1.2 [11/03/2020] [Modelos de Ciclos de Negócio Reais (RBC)] (https://github.com/Grupo-de-Pesquisa-em-Macro-Aplicada/Ibmec-Pesquisa-Macro-Aplicada/raw/master/RBC.pdf) 
+## 1.2 [11/03/2020] [Modelos de Ciclos de Negócio Reais (RBC)](https://github.com/Grupo-de-Pesquisa-em-Macro-Aplicada/Ibmec-Pesquisa-Macro-Aplicada/raw/master/RBC.pdf) 
 Análise das flutuações econômicas após choques tecnológicos em modelos que considerem apenas variáveis reais, os chamados Real Business Cycles models (RBC), seguindo o modelo apresentado no capítulo 1 de Barbosa (2017). 
 ## 1.3 [18/03/2020] Modelos Novo Keynesianos (NK) 
 O insucesso dos modelos RBC em replicar os fatos estilizados trouxe os chamados modelos Novo Keynesianos (NK). Esses modelos diferem dos anteriores já que incorporam rigidez nominal de preços (e/ou salários), o que dá espaço para a política econômica ter efeito em variáveis reais no curto prazo. Seguiremos o modelo do capítulo 6 de Barbosa (2017). 
